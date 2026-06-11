@@ -1,5 +1,58 @@
+# Backups
 *.bak
+
+# Python
 *.pyc
+*.pyo
 __pycache__/
-.DS_Store
+*.egg-info/
+.eggs/
+dist/
+build/
+venv/
+.venv/
+env/
+
+# Environment files — never commit these
+.env
+.env.*
+*.env
+.env.local
+.env.docker.*
+
+# Database dumps — never commit these
 *.sql
+*.dump
+*.db
+*.sqlite3
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/settings.json
+
+# Secrets and keys
+*.pem
+*.key
+*.p12
+id_rsa
+id_ed25519
+secrets.json
+
+# Media and uploads
+*.mp4
+*.mov
+*.zip
+*.tar.gz
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
